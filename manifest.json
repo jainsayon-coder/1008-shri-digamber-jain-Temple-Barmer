@@ -1,0 +1,95 @@
+{
+  "name": "श्री 1008 चन्द्र प्रभ दिगम्बर जैन मंदिर, बाड़मेर",
+  "short_name": "चन्द्र प्रभ मंदिर",
+  "description": "श्री 1008 चन्द्र प्रभ दिगम्बर जैन मंदिर, चंद्राचल तीर्थ, महावीर चौक, बाड़मेर - मंदिर की आधिकारिक वेबसाइट",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FFFFFF",
+  "theme_color": "#D4AF37",
+  "lang": "hi-IN",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%23D4AF37' width='192' height='192'/><text x='96' y='120' font-size='80' text-anchor='middle' fill='%23FFF' font-weight='bold'>🕉</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect fill='%23D4AF37' width='512' height='512'/><text x='256' y='380' font-size='250' text-anchor='middle' fill='%23FFF' font-weight='bold'>🕉</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["religion", "spirituality"],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 720'><rect fill='%23FFE4B5' width='540' height='720'/><text x='270' y='100' font-size='40' text-anchor='middle' fill='%23D4AF37' font-weight='bold'>🙏 स्वागत है 🙏</text><text x='270' y='150' font-size='24' text-anchor='middle' fill='%232C1810'>श्री 1008 चन्द्र प्रभ</text></svg>",
+      "sizes": "540x720",
+      "type": "image/svg+xml",
+      "form_factor": "narrow"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "मंदिर समय",
+      "short_name": "समय",
+      "description": "मंदिर के दर्शन के समय",
+      "url": "/index.html#timings",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect fill='%23FFA500' width='96' height='96'/><text x='48' y='65' font-size='40' text-anchor='middle' fill='white'>⏰</text></svg>",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "मंदिर का पता",
+      "short_name": "पता",
+      "description": "मंदिर की स्थिति और दिशा",
+      "url": "/index.html#location",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect fill='%234CAF50' width='96' height='96'/><text x='48' y='65' font-size='40' text-anchor='middle' fill='white'>📍</text></svg>",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "संपर्क करें",
+      "short_name": "संपर्क",
+      "description": "मंदिर प्रबंधन से संपर्क करें",
+      "url": "/index.html#contact",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect fill='%23FF6347' width='96' height='96'/><text x='48' y='65' font-size='40' text-anchor='middle' fill='white'>📞</text></svg>",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ],
+  "share_target": {
+    "action": "/share",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
+  "screenshots_wide": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 720'><defs><linearGradient id='grad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'><stop offset='0%25' style='stop-color:%23FFF8DC;stop-opacity:1' /><stop offset='100%25' style='stop-color:%23FFE4B5;stop-opacity:1' /></linearGradient></defs><rect fill='url(%23grad)' width='1280' height='720'/><text x='640' y='100' font-size='60' text-anchor='middle' fill='%23D4AF37' font-weight='bold'>🙏 स्वागत है 🙏</text><text x='640' y='200' font-size='40' text-anchor='middle' fill='%232C1810'>श्री 1008 चन्द्र प्रभ दिगम्बर जैन मंदिर</text><text x='640' y='250' font-size='32' text-anchor='middle' fill='%23FFA500'>बाड़मेर, राजस्थान</text></svg>",
+      "sizes": "1280x720",
+      "type": "image/svg+xml",
+      "form_factor": "wide"
+    }
+  ]
+}
